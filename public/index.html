@@ -64,19 +64,22 @@
         <h2>Research</h2>
         <div class="research-studies">
           <article class="research-copy">
-            <h3>Causal inference</h3>
+            <h3>Causal analysis of climate simulations and palaeoclimate records</h3>
             <p>
-              When two parts of the climate system change together, can their records tell us whether
-              one drove the other or both responded to a third process? I test this with simulated systems where I know
-              the direction and delay of each link. I compare Granger causality, convergent cross
-              mapping and PCMCI+ on the same records.
+              When sea ice retreats and the air warms, how can we tell which change helped drive the
+              other? I built a prototype to explore questions like this more quickly in climate model
+              output. It groups grid cells with similar histories, then uses PCMCI to test for lagged
+              links among regional averages of air temperature, sea-ice cover and precipitation.
             </p>
             <p>
-              One experiment keeps the size of the dating errors fixed but moves them to different
-              parts of each record. I track when a method recovers the original link, when it
-              reverses the direction and when it finds a connection between independent series.
+              In palaeoclimate records, dating errors can change which signal appears to lead.
+              I use simulations with known links to compare Granger causality, convergent cross
+              mapping and PCMCI+. I vary where the dating errors are largest and track when each
+              method recovers the driver, reverses the direction or finds a link between independent
+              records.
             </p>
             <div class="inline-links">
+              <a href="https://github.com/Peisong-Zheng/DO_causality">Climate model prototype</a>
               <a href="https://github.com/Peisong-Zheng/chronology_uncertainty_causal">Dating-error experiments</a>
             </div>
           </article>
