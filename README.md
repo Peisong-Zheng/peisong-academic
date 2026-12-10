@@ -1,6 +1,6 @@
 # Peisong Zheng · 郑培松
 
-个人学术主页。英文入口为 `public/index.html`，中文入口为 `public/zh.html`。两页共用 `public/style.css` 和本地图片、字体，直接打开即可浏览。修改论文、项目说明或任职信息时，请同步更新两个语言版本。
+个人学术主页以英文呈现，姓名下保留中文署名。编辑 `public/index.html` 即可更新主页内容，旧地址 `public/zh.html` 自动转到英文首页。样式、图片和字体均存放在 `public/` 下。
 
 ![英文首页桌面预览](preview.webp)
 
