@@ -27,7 +27,7 @@
 
 ## 图片、数据与字体
 
-- **作者肖像**。基于本人提供的三张参考照片进行生成式编辑，移除自拍手机，调整姿势、背景和表情。主页使用本地托管的 WebP。
+- **作者肖像**。本人提供的海边照片，使用原始 JPEG 文件，点击可查看大图。
 - **NGRIP 冰芯曲线**。使用哥本哈根大学发布的 GICC05modelext 时间标尺及 NGRIP 冰芯 δ¹⁸O 二十年均值，绘制距 1950 年 48 至 28 千年的 1,000 个观测点。横轴由早至晚，纵轴为千分比。数据取自本站作者的古气候数据浏览器，原始研究署名为 North Greenland Ice Core Project members。[数据发布页](https://nbi.ku.dk/english/research/pice/centre-for-ice-and-climate/data/) · [原始研究](https://doi.org/10.1038/nature02805)
 - **互动项目预览**。四张图均截自对应工具的运行画面。古气候浏览器展示南极冰芯 CO₂ 与温度记录，轨道演示使用 NASA Blue Marble 地球纹理，四川天气演示叠加 Copernicus 地形和 Open-Meteo 气象数据。各项目页面提供操作说明与数据来源。[古气候数据](https://paleo-data-website.pages.dev/) · [轨道旋回](https://milankovitch-cycles-demo.pages.dev/) · [临界点演示](https://do-dynamics-demo.pages.dev/) · [四川地形与天气](https://weather-demo-asn.pages.dev/)
 - **Instrument Sans**。字体本地托管，采用 SIL Open Font License 1.1。许可证随字体保存于 `public/assets/Instrument-Sans-LICENSE.txt`。[字体项目](https://github.com/Instrument/instrument-sans)
