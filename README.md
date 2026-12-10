@@ -22,7 +22,7 @@
 
 - 剑桥地理系与课题组列出了博士项目、导师、教育经历和学术邮箱。课题组也提供 Google Scholar 与 GitHub 的作者链接。[剑桥地理系](https://www.geog.cam.ac.uk/people/zheng/) · [课题组](https://osmanclimate.com/team/) · [Google Scholar](https://scholar.google.com/citations?user=z0OeIJYAAAAJ) · [ORCID](https://orcid.org/0000-0003-0522-476X) · [GitHub](https://github.com/Peisong-Zheng)
 - 代表论文选取三篇第一作者作品，涵盖南大洋末次冰消期增温、末次冰期南极气温与大气 CO₂，以及两极跷跷板综述。中文综述 DOI 为 `10.7515/JEE211004`。[2025 GRL](https://doi.org/10.1029/2025GL117155) · [2021 GRL](https://doi.org/10.1029/2021GL093868) · [汕头大学书目](https://sci.stu.edu.cn/info/1135/2407.htm)
-- 研究区关联论文分析代码、事件发生时间建模和定年误差实验。北极水团识别归入硕士研究经历。[南大洋研究代码](https://github.com/Peisong-Zheng/Last_deglaciation/tree/public-release) · [PaleoNEST](https://github.com/Peisong-Zheng/PaleoNEST) · [定年误差实验](https://github.com/Peisong-Zheng/chronology_uncertainty_causal) · [北极水团研究](https://github.com/Peisong-Zheng/Clustering_under_the_ice)
+- Research 分别介绍因果推断、非均匀采样的古气候时间序列、机器学习与 AI。北极水团分类和飓风损毁预测列入机器学习经历。[南大洋研究代码](https://github.com/Peisong-Zheng/Last_deglaciation/tree/public-release) · [PaleoNEST](https://github.com/Peisong-Zheng/PaleoNEST) · [定年误差实验](https://github.com/Peisong-Zheng/chronology_uncertainty_causal) · [北极水团研究](https://github.com/Peisong-Zheng/Clustering_under_the_ice)
 - 2024 年 EGU 维也纳口头报告和 AGU 华盛顿海报题名相同，以同一研究题名列出两场展示。网页链接到 `public/presentations/` 下的19 页演讲幻灯片和单页海报 PDF。EGU 演讲 PDF 保留历史幻灯片的文字，当前联系方式请见主页。[EGU 会议摘要](https://meetingorganizer.copernicus.org/EGU24/EGU24-9411.html) · [AGU 会议摘要](https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/1550168)
 
 ## 图片、数据与字体

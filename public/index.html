@@ -64,18 +64,17 @@
         <h2>Research</h2>
         <div class="research-layout">
           <article class="research-copy">
-            <h3>Causal inference with uncertain dates</h3>
+            <h3>Causal inference</h3>
             <p>
-              If two ice cores record a shift at slightly different times, the gap could reflect a
-              physical delay or an error in their dates. I test how well causal methods can tell the
-              difference using simulated time series. In some simulations one series drives the other,
-              through a linear or nonlinear link. In others the series evolve independently.
+              When two parts of the climate system change together, can their records tell us whether
+              one drove the other or both responded to a third process? I test this with simulated systems where I know
+              the direction and delay of each link. I compare Granger causality, convergent cross
+              mapping and PCMCI+ on the same records.
             </p>
             <p>
-              I vary where dating errors fall while keeping their overall size fixed. I then compare
-              Granger causality, convergent cross mapping and PCMCI+ against the known relationship.
-              I track when each method recovers the direction, reverses it or finds a link between
-              independent series.
+              One experiment keeps the size of the dating errors fixed but moves them to different
+              parts of each record. I track when a method recovers the original link, when it
+              reverses the direction and when it finds a connection between independent series.
             </p>
             <div class="inline-links">
               <a href="https://github.com/Peisong-Zheng/chronology_uncertainty_causal">Dating-error experiments</a>
@@ -100,40 +99,44 @@
         </div>
         <div class="research-studies">
           <article class="research-copy">
-            <h3>Time series of abrupt climate change</h3>
+            <h3>Working with irregular palaeoclimate time series</h3>
             <p>
-              Air bubbles and the ice around them have different ages. To compare Antarctic warming
-              with rising atmospheric CO₂, I aligned the two records and estimated rates of change
-              during individual cold intervals in Greenland. I used permutation tests to assess
-              trends across events and repeated the analysis with alternative chronologies to see
-              how much the results depended on the dating.
+              In the WAIS Divide ice core from West Antarctica, CO₂ samples were about 88 years apart on
+              average, with uneven gaps between them. To estimate how fast CO₂ rose during each
+              event, I drew a new value for each observation using its measurement uncertainty,
+              interpolated onto a regular time grid and applied a 300-year moving average. Repeating
+              this gave me a range of plausible rates for each rise.
             </p>
             <p>
-              I also develop PaleoNEST to study the timing of abrupt events. It models event rates in
-              continuous time, so I can ask whether a proposed driver helps explain when events occur
-              after accounting for earlier events.
+              The air trapped in an ice core is younger than the surrounding ice. I checked how
+              uncertainty in that age difference affected event durations and repeated the analysis
+              on an alternative chronology. When the question is how often events occur, I use
+              their estimated ages directly in PaleoNEST, a continuous-time event-rate model.
             </p>
             <div class="inline-links">
-              <a href="https://doi.org/10.1029/2021GL093868">Ice-core study</a>
-              <a href="https://github.com/Peisong-Zheng/PaleoNEST">PaleoNEST</a>
+              <a href="https://doi.org/10.1029/2021GL093868">Antarctic ice-core study</a>
+              <a href="https://github.com/Peisong-Zheng/PaleoNEST">PaleoNEST event-rate models</a>
             </div>
           </article>
           <article class="research-copy">
-            <h3>Machine learning for climate fields</h3>
+            <h3>Machine learning and AI</h3>
             <p>
-              Where did warming begin at the end of the last ice age? I used principal component
-              analysis and Gaussian mixture models to group locations with similar temperature
-              histories. Four regional patterns emerged across the reconstructed climate field.
+              I use unsupervised learning to find patterns in ocean observations and climate
+              reconstructions. I used principal component analysis and Gaussian mixture models to
+              identify water masses beneath Arctic sea ice from temperature and salinity profiles.
+              Applying these methods to a global temperature reconstruction revealed four regions
+              with distinct warming histories. My co-authors and I found that the Southern Ocean was
+              already warming around 21,000 years ago, while high northern latitudes were still cooling.
             </p>
             <p>
-              I used Bayesian change-point analysis to estimate when warming began in each region and
-              checked the timing by measuring trends over a range of timescales. My co-authors and I
-              found that the Southern Ocean began warming around 21,000 years ago, while high northern
-              latitudes were still cooling.
+              I have also worked on predicting hurricane damage to buildings. In a Cambridge team
+              project, I combined storm tracks, weather reanalysis and terrain data to describe the
+              storm conditions at each building for the prediction model.
             </p>
             <div class="inline-links">
-              <a href="https://doi.org/10.1029/2025GL117155">Southern Ocean study</a>
-              <a href="https://github.com/Peisong-Zheng/Last_deglaciation/tree/public-release">Analysis code</a>
+              <a href="https://github.com/Peisong-Zheng/Clustering_under_the_ice">Arctic water masses</a>
+              <a href="https://github.com/Peisong-Zheng/Last_deglaciation/tree/public-release">Deglaciation analysis</a>
+              <a href="https://github.com/ai4er-cdt/hurricane-harm-herald">Hurricane damage project</a>
             </div>
           </article>
         </div>
@@ -283,60 +286,17 @@
       <section class="background container section" id="background">
         <h2>Background</h2>
         <div class="bio">
-          <article>
-            <h3>Geophysics and fluid dynamics</h3>
-            <div>
-              <p>
-                My BSc in Geophysics at the China University of Geosciences (Wuhan) gave me a
-                foundation in linear algebra, probability, numerical analysis and the equations of
-                mathematical physics. For my 2018 thesis, I modelled the waves a landslide at Lianzi
-                Cliff could generate in the Three Gorges Reservoir.
-              </p>
-              <p>
-                I used DualSPHysics to run three-dimensional, GPU-accelerated simulations with
-                smoothed particle hydrodynamics. By varying the reservoir level, I could compare
-                wave-height time series as well as the velocity and pressure fields as the waves spread.
-              </p>
-            </div>
-          </article>
-          <article>
-            <h3>Machine learning at Cambridge</h3>
-            <div>
-              <p>
-                I completed the Cambridge MRes in AI for the Study of Environmental Risks (AI4ER) with
-                distinction in 2023. My project used temperature and salinity profiles collected beneath
-                Arctic sea ice to identify water masses. I used principal component analysis and Gaussian
-                mixture models, then tested how the map changed with the choice of training profiles
-                and the number of classes.
-              </p>
-              <p>
-                To follow changes over time, I interpolated the profiles onto common pressure levels
-                and adjusted the sampling across regions and seasons. In a separate AI4ER team
-                project on hurricane damage, I matched storm tracks and weather reanalysis to
-                individual buildings to describe the conditions each experienced.
-              </p>
-              <div class="inline-links">
-                <a href="https://github.com/Peisong-Zheng/Clustering_under_the_ice">Arctic water-mass project</a>
-              </div>
-            </div>
-          </article>
-          <article>
-            <h3>Palaeoclimate research and teaching</h3>
-            <div>
-              <p>
-                I first worked with Antarctic ice-core records during my MSc in Geography in Wuhan
-                (2021), then worked as a research assistant at Shantou University. In 2023 I began my
-                PhD with Matt Osman at Cambridge, studying how changes in the ocean connect the
-                climates of the two hemispheres.
-              </p>
-              <p>
-                In 2024 and 2025 I taught Cambridge undergraduates about Dansgaard–Oeschger events
-                and the bipolar seesaw in small-group supervisions. I received the Emily Davies
-                Postgraduate Scholarship from Girton College.
-              </p>
-              <div class="inline-links"><a href="https://osmanclimate.com/team/">Research group</a></div>
-            </div>
-          </article>
+          <p>
+            I studied geophysics at the China University of Geosciences (Wuhan). For my undergraduate
+            thesis, I drew on my training in mathematical physics and numerical analysis to model
+            the waves a landslide at Lianzi Cliff could generate in the Three Gorges Reservoir. After my BSc in 2018, I stayed in Wuhan for an MSc in Geography and began
+            working with Antarctic ice cores. I completed the MSc in 2021.
+          </p>
+          <p>
+            I moved to Cambridge in 2022 to join the AI for the Study of Environmental Risks
+            programme (AI4ER). I completed the MRes with distinction in 2023, then began my PhD
+            with Matt Osman in the Department of Geography, working with the British Antarctic Survey.
+          </p>
         </div>
       </section>
     </main>

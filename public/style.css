@@ -191,21 +191,17 @@ h2 {
 .research-copy {
   max-width: 65ch;
 }
-.research-copy h3,
-.bio h3 {
+.research-copy h3 {
   font: 400 clamp(21px, 1.8vw, 26px)/1.25 var(--serif);
   letter-spacing: -0.025em;
   text-wrap: balance;
-}
-.research-copy h3 {
   margin-bottom: 12px;
 }
 .research-copy p + p,
 .bio p + p {
   margin-top: 10px;
 }
-.research-copy .inline-links,
-.bio .inline-links {
+.research-copy .inline-links {
   margin-top: 12px;
 }
 .research-studies {
@@ -330,21 +326,8 @@ h2 {
   margin-top: 5px;
 }
 .bio {
-  margin-top: 24px;
-}
-.bio article {
-  display: grid;
-  grid-template-columns: minmax(180px, 0.66fr) minmax(0, 1.34fr);
-  gap: clamp(26px, 6vw, 80px);
-  align-items: baseline;
-}
-.bio article + article {
-  margin-top: 22px;
-  padding-top: 22px;
-  border-top: 1px solid var(--rule);
-}
-.bio article > div {
-  max-width: 68ch;
+  margin-top: 18px;
+  max-width: 70ch;
 }
 .footer-line {
   display: flex;
@@ -435,13 +418,9 @@ h2 {
     padding-block: 33px;
   }
   .research-layout,
-  .research-studies,
-  .bio article {
+  .research-studies {
     grid-template-columns: 1fr;
     gap: 16px;
-  }
-  .bio article {
-    gap: 8px;
   }
   .research-studies {
     row-gap: 25px;
