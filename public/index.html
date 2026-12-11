@@ -6,7 +6,7 @@
     <meta content="width=device-width,initial-scale=1" name="viewport" />
     <meta content="#ffffff" name="theme-color" />
     <meta
-      content="Peisong Zheng studies abrupt climate change at Cambridge and the British Antarctic Survey using causal inference, time-series analysis and machine learning."
+      content="Peisong Zheng is a PhD student in AI4ER at Cambridge studying dynamical relationships in palaeoclimate records and causal graphs in climate model fields."
       name="description"
     />
     <title>Peisong Zheng | Palaeoclimate Research</title>
@@ -20,7 +20,7 @@
       <div class="container navline">
         <a aria-label="Peisong Zheng, home" class="brand" href="#top">P. Zheng</a>
         <nav aria-label="Main navigation">
-          <a href="#research">Research</a><a href="#papers">Publications</a
+          <a href="#research">Recent research</a><a href="#papers">Publications</a
           ><a href="#presentations">Talks &amp; posters</a><a href="#projects">Projects</a
           ><a href="#background">Background</a>
         </nav>
@@ -43,14 +43,16 @@
           /></a>
         </figure>
         <div class="introduction">
-          <p class="position">PhD researcher in palaeoclimate</p>
+          <p class="position">PhD student, AI for the Study of Environmental Risks (AI4ER)</p>
           <p class="affiliation">
             Department of Geography, University of Cambridge<br />British Antarctic Survey
           </p>
           <p class="intro-text">
-            I study abrupt climate change using ice cores, ocean sediments and climate models. I use
-            time-series analysis and machine learning to trace where warming began, and test how
-            reliably we can infer cause and effect when the dates are uncertain.
+            I specialise in extracting dynamical relationships from noisy, irregularly sampled palaeoclimate
+            records, such as ice cores and ocean sediments, with uncertainty in both dates and measured values.
+            I develop methods to reduce the dimensionality of multivariate climate fields and reconstruct
+            spatiotemporal causal graphs. I combine physical interpretation with tests of how observational
+            uncertainty, background climate and modelling assumptions affect the inferred relationships.
           </p>
           <div class="profiles">
             <a href="https://www.geog.cam.ac.uk/people/zheng/">Cambridge profile</a
@@ -61,67 +63,145 @@
         </div>
       </section>
       <section class="section container" id="research">
-        <h2>Research</h2>
+        <h2>Recent research</h2>
         <div class="research-studies">
-          <article class="research-copy">
-            <h3>Causal analysis of climate simulations and palaeoclimate records</h3>
-            <p>
-              When sea ice retreats and the air warms, how can we tell which change helped drive the
-              other? I built a prototype to explore questions like this more quickly in climate model
-              output. It groups grid cells with similar histories, then uses PCMCI to test for lagged
-              links among regional averages of air temperature, sea-ice cover and precipitation.
-            </p>
-            <p>
-              In palaeoclimate records, dating errors can change which signal appears to lead.
-              I use simulations with known links to compare Granger causality, convergent cross
-              mapping and PCMCI+. I vary where the dating errors are largest and track when each
-              method recovers the driver, reverses the direction or finds a link between independent
-              records.
-            </p>
-            <div class="inline-links">
-              <a href="https://github.com/Peisong-Zheng/DO_causality">Climate model prototype</a>
-              <a href="https://github.com/Peisong-Zheng/chronology_uncertainty_causal">Dating-error experiments</a>
+          <article class="research-study">
+            <header>
+              <h3>Dimensionality Reduction and Causal Mapping of Climate Model Fields</h3>
+              <p class="study-meta">Doctoral research, 2024–present</p>
+              <div class="inline-links">
+                <a href="https://github.com/Peisong-Zheng/DO_causality">Analysis code</a>
+              </div>
+            </header>
+            <div class="study-text">
+              <p>
+                I developed a Python workflow for CCSM4 surface air temperature, precipitation and sea-ice
+                fields. Principal component analysis (PCA/EOF analysis) identifies temporal modes. Gaussian
+                mixture models (GMMs) group grid cells by their spatial loadings to form area-weighted regional
+                time series.
+              </p>
+              <p>
+                I applied PCMCI with linear and nonlinear conditional-independence tests to investigate lagged
+                relationships among the regional series, then mapped the inferred links back onto the climate
+                fields to examine atmospheric and sea-ice interactions.
+              </p>
+              <p>
+                I am using regime-learning methods and idealised dynamical models to investigate how climate
+                regimes, response timescales and analysis choices affect the inferred networks. I am also
+                developing a broader reduction framework incorporating canonical correlation analysis.
+              </p>
             </div>
           </article>
-          <article class="research-copy">
-            <h3>Working with irregular palaeoclimate time series</h3>
-            <p>
-              In the WAIS Divide ice core from West Antarctica, CO₂ samples were about 88 years apart on
-              average, with uneven gaps between them. To estimate how fast CO₂ rose during each
-              event, I drew a new value for each observation using its measurement uncertainty,
-              interpolated onto a regular time grid and applied a 300-year moving average. Repeating
-              this gave me a range of plausible rates for each rise.
-            </p>
-            <p>
-              The air trapped in an ice core is younger than the surrounding ice. I checked how
-              uncertainty in that age difference affected event durations and repeated the analysis
-              on an alternative chronology. When the question is how often events occur, I use
-              their estimated ages directly in PaleoNEST, a continuous-time event-rate model.
-            </p>
-            <div class="inline-links">
-              <a href="https://doi.org/10.1029/2021GL093868">Antarctic ice-core study</a>
-              <a href="https://github.com/Peisong-Zheng/PaleoNEST">PaleoNEST event-rate models</a>
+          <article class="research-study">
+            <header>
+              <h3>Early Warming over the Southern Ocean during the Last Deglaciation</h3>
+              <p class="study-meta">First author · Geophysical Research Letters (2025), 52, e2025GL117155</p>
+              <div class="inline-links">
+                <a href="https://doi.org/10.1029/2025GL117155">Paper</a>
+                <a href="https://github.com/Peisong-Zheng/Last_deglaciation">Analysis code</a>
+              </div>
+            </header>
+            <div class="study-text">
+              <p>
+                I analysed the Last Glacial Maximum Reanalysis (LGMR), a global temperature reconstruction
+                combining palaeoclimate proxies with climate-model information. I used GMMs of grid-cell PCA
+                loadings to map the regional expression of an early-warming mode relative to the broader
+                deglacial trend.
+              </p>
+              <p>
+                I estimated regional warming onsets using Bayesian change-point detection and multiscale trend
+                analysis. I assessed reconstruction-ensemble uncertainty, classification probabilities and
+                sensitivity to the number of clusters and the analysis window.
+              </p>
+              <p>
+                I compared Northern and Southern Hemisphere temperature trajectories with existing TraCE
+                single-forcing simulations to examine the signatures of greenhouse-gas warming, orbital forcing
+                and ocean heat redistribution.
+              </p>
             </div>
           </article>
-          <article class="research-copy">
-            <h3>Machine learning and AI</h3>
-            <p>
-              I use unsupervised learning to find patterns in ocean observations and climate
-              reconstructions. I used principal component analysis and Gaussian mixture models to
-              identify water masses beneath Arctic sea ice from temperature and salinity profiles.
-              Applying these methods to a global temperature reconstruction revealed four regions
-              with distinct warming histories. My co-authors and I found that the Southern Ocean was
-              already warming around 21,000 years ago, while high northern latitudes were still cooling.
-            </p>
-            <p>
-              I have also worked on predicting hurricane damage to buildings. In a Cambridge team
-              project, I combined storm tracks, weather reanalysis and terrain data to describe the
-              storm conditions at each building for the prediction model.
-            </p>
-            <div class="inline-links">
-              <a href="https://github.com/Peisong-Zheng/Clustering_under_the_ice">Arctic water masses</a>
-              <a href="https://github.com/Peisong-Zheng/Last_deglaciation/tree/public-release">Deglaciation analysis</a>
-              <a href="https://github.com/ai4er-cdt/hurricane-harm-herald">Hurricane damage project</a>
+          <article class="research-study">
+            <header>
+              <h3>Drivers of Abrupt Climate Transitions Using Point Process Models</h3>
+              <p class="study-meta">Doctoral research, 2025–2026 · Manuscript in preparation</p>
+              <div class="inline-links">
+                <a href="https://github.com/Peisong-Zheng/MCV_ORB">Analysis code</a>
+                <a href="https://github.com/Peisong-Zheng/PaleoNEST">PaleoNEST code</a>
+              </div>
+            </header>
+            <div class="study-text">
+              <p>
+                I combined the ages of warming onsets in the NGRIP Greenland ice core and transitions in
+                U–Th-dated speleothems with the LR04 benthic isotope stack, atmospheric CO₂ and orbital records
+                to investigate how background climate and orbital forcing influence the recurrence of abrupt
+                events.
+              </p>
+              <p>
+                I developed continuous-time, history-dependent point-process models to test whether orbital
+                phase adds explanatory information after accounting for background climate and recent events.
+                The likelihood uses both events and event-free intervals, with separate baseline rates for
+                distinct records.
+              </p>
+              <p>
+                I calibrated the orbital-phase tests with simulations from the fitted null model, propagated
+                correlated age uncertainties while preserving event order, and checked event definitions and
+                history assumptions. These tests distinguish sensitivity to dating from variability between
+                possible event sequences.
+              </p>
+              <p>
+                I am developing PaleoNEST (2026), a set of Python tools for event-rate likelihood fitting,
+                simulation and nested model comparison, with explicit time direction and independent observation
+                intervals.
+              </p>
+            </div>
+          </article>
+          <article class="research-study">
+            <header>
+              <h3>Different Trends in Antarctic Temperature and Atmospheric CO₂ during the Last Glacial</h3>
+              <p class="study-meta">First author · Geophysical Research Letters (2021), 48, e2021GL093868</p>
+              <div class="inline-links">
+                <a href="https://doi.org/10.1029/2021GL093868">Paper</a>
+              </div>
+            </header>
+            <div class="study-text">
+              <p>
+                I used an Antarctic five-core isotope stack and the WAIS Divide CO₂ record to investigate how
+                temperature and carbon-cycle responses changed with glacial background conditions. I extracted
+                event amplitudes and rates of change during Greenland cold intervals.
+              </p>
+              <p>
+                I tested trends in event response rates with permutation tests and directly compared their
+                standardised slopes through uncertainty resampling. I checked event matching, alternative
+                records and chronologies, gas–ice age uncertainty, preprocessing, and linear versus asymptotic
+                temperature-response models.
+              </p>
+              <p>
+                I used the differing temperature and CO₂ responses to evaluate mechanisms involving ocean
+                circulation, sea ice and carbon cycling, including the possibility that temperature and CO₂
+                respond differently to a shared driver.
+              </p>
+            </div>
+          </article>
+          <article class="research-study">
+            <header>
+              <h3>Causal Inference under Chronological Uncertainty</h3>
+              <p class="study-meta">Doctoral methods research, 2025–present</p>
+              <div class="inline-links">
+                <a href="https://github.com/Peisong-Zheng/chronology_uncertainty_causal">Benchmark code</a>
+              </div>
+            </header>
+            <div class="study-text">
+              <p>
+                I am building a controlled benchmark using synthetic, autocorrelated series with known linear or
+                nonlinear coupling and independent controls. I assign irregular observations temporally
+                correlated dating errors with constant, age-dependent or locally elevated uncertainty.
+              </p>
+              <p>
+                I compare PCMCI+, Granger causality, convergent cross mapping and Liang–Kleeman information flow
+                across ensembles of chronologies that preserve sample order. Baselines with accurate ages let me
+                separate dating effects from interpolation and track the inferred direction and method-specific
+                scores.
+              </p>
             </div>
           </article>
         </div>
