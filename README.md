@@ -18,6 +18,8 @@
 
 本地预览也可以在仓库根目录运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory public`，然后在浏览器打开 [本机预览](http://127.0.0.1:8000/)。
 
+更新主页时请保留 `public/index.html` 中 Google Search Console 和 Bing Webmaster Tools 的验证标签。若更换正式域名，请同步更新首页的 `canonical`、`public/sitemap.xml` 和 `public/robots.txt`，并在两个平台验证新网址。
+
 ## 学术资料
 
 - 剑桥地理系与课题组列出了博士项目、导师、教育经历和学术邮箱。课题组也提供 Google Scholar 与 GitHub 的作者链接。[剑桥地理系](https://www.geog.cam.ac.uk/people/zheng/) · [课题组](https://osmanclimate.com/team/) · [Google Scholar](https://scholar.google.com/citations?user=z0OeIJYAAAAJ) · [ORCID](https://orcid.org/0000-0003-0522-476X) · [GitHub](https://github.com/Peisong-Zheng)
