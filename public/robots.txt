@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peisong-academic.pages.dev/sitemap.xml
